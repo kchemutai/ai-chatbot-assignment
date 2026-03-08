@@ -1,0 +1,72 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Compiled Python files
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# =========================
+# Virtual Environment
+# =========================
+venv/
+env/
+ENV/
+
+# =========================
+# Django
+# =========================
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+media/
+
+# =========================
+# Python Environment Files
+# =========================
+.env
+.env.*
+*.env
+
+# =========================
+# MacOS
+# =========================
+.DS_Store
+
+# =========================
+# VSCode / IDE
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# PyCharm
+# =========================
+*.iml
+
+# =========================
+# Coverage / testing
+# =========================
+.coverage
+htmlcov/
+.tox/
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints
+
+# =========================
+# Misc
+# =========================
+*.swp
+*.swo
